@@ -1,0 +1,140 @@
+.imagen-de-galeria {
+    width: 200px;
+    height: 330px;
+    border: 3px solid black;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+}
+.imagen-de-galeria img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+}
+.cover-for-box{ 
+    position: absolute;
+    top:-20px;
+    left: -40px;
+    width: 45px;
+    height: 45px;
+    z-index: 1;
+}
+main{
+    display: flex;
+    flex-direction: column;
+}
+#juegos-arriba{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#juegos-abajo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-top: 20px;
+}
+#galeria-de-imagenes{
+    position: relative;
+    padding-top: 60px;
+}
+body{
+    margin: 0;
+    min-height: 100vh;
+    border: 1px solid black;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    background-color: red;
+    color: white;
+}
+header nav ul li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+nav ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    justify-content: space-around;
+    gap: 20px;
+}
+#enlaces-fotos a{
+    color: black;
+}
+#imagen-fullsize img{
+    width: 100%;
+    height: 100%;
+}
+#imagen-fullsize{
+    display: flex;
+    justify-content: center;
+}
+.cartucho{
+    position: absolute;
+    right: -25px;
+    bottom: 4px;
+    width: 45px;
+    height: 80px;
+}
+.portada-cartucho{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+}
+.imagen-de-galeria article{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+#info-de-juego{
+    padding: 50px;
+    background-color: red;
+    color: white;
+    margin: 50px;
+    border-radius:15px;
+    
+}
+h1{
+    border-bottom: 2px white solid;
+}
+h2{
+    border-bottom: 1px white solid;
+}
+table{
+    background-color: darkred;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    font-size: large;
+    margin-top: 15px;
+}
+caption{
+    font-size: larger;
+    font-weight: 800;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 1px solid white;
+    padding: 5px;
+}
+td{
+    border: 1px solid rgb(51, 0, 0);
+    padding: 5px;   
+}
+th{
+    border: 1px solid rgb(51, 0, 0);
+    padding: 5px;
+}
