@@ -1,163 +1,163 @@
 .imagen-de-galeria {
-    width: 200px;
-    height: 330px;
-    border: 3px solid black;
-    border-radius: 15px;
-    overflow: hidden;
-    position: relative;
+    width: 200px; /* Establece el ancho de la tarjeta */
+    height: 330px; /* Establece la altura de la tarjeta */
+    border: 3px solid black; /* Añade un borde negro de 3 píxeles */
+    border-radius: 15px; /* Redondea las esquinas */
+    overflow: hidden; /* Oculta el contenido que sobresale */
+    position: relative; /* Establece el punto de referencia para elementos absolutos */
 }
 .imagen-de-galeria img{
-    object-fit: cover;
-    height: 100%;
-    width: 100%;
-    position: absolute;
+    object-fit: cover; /* Ajusta la imagen cubriendo todo el espacio */
+    height: 100%; /* Ocupa el 100% de la altura del contenedor */
+    width: 100%; /* Ocupa el 100% del ancho del contenedor */
+    position: absolute; /* Permite colocar la imagen mediante coordenadas */
 }
 .cover-for-box{ 
-    position: absolute;
-    top:-20px;
-    left: -40px;
-    width: 45px;
-    height: 45px;
-    z-index: 1;
+    position: absolute; /* Permite posicionar la imagen libremente */
+    top:-20px; /* Desplaza la imagen 20 píxeles hacia arriba */
+    left: -40px; /* Desplaza la imagen 40 píxeles hacia la izquierda */
+    width: 45px; /* Establece el ancho de la imagen */
+    height: 45px; /* Establece la altura de la imagen */
+    z-index: 1; /* Coloca la imagen en una capa superior, y si, lo tengo en los apuntes como la parte de position. */
 }
 main{
-    display: flex;
-    flex-direction: column;
+    display: flex; /* Activa el sistema Flexbox */
+    flex-direction: column; /* Organiza los elementos verticalmente */
 }
 #juegos-arriba{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
+    display: flex; /* Activa Flexbox para organizar los juegos */
+    justify-content: center; /* Centra los elementos horizontalmente */
+    align-items: center; /* Centra los elementos verticalmente */
+    gap: 20px; /* Deja 20 píxeles de separación entre los elementos */  
 }
 #juegos-abajo{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    padding-top: 20px;
+    display: flex; /* Activa Flexbox para organizar los juegos */
+    justify-content: center; /* Centra los elementos horizontalmente */
+    align-items: center; /* Centra los elementos verticalmente */   
+    gap: 20px; /* Deja 20 píxeles de separación entre los elementos */
+    padding-top: 20px; /* Añade 20 píxeles de espacio interior arriba */
 }
 #galeria-de-imagenes{
-    position: relative;
-    padding-top: 60px;
+    position: relative; /* Establece una referencia para elementos posicionados */
+    padding-top: 60px; /* Añade 60 píxeles de espacio interior arriba */
 }
 body{
-    margin: 0;
-    min-height: 100vh;
-    border: 1px solid black;
+    margin: 0; /* Elimina los márgenes exteriores predeterminados */
+    min-height: 100vh; /* Establece una altura mínima igual a la ventana */
+    border: 1px solid black; /* Añade un borde negro de 1 píxel */
 }
 header nav{
-    display: flex;
-    justify-content: space-between;
-    flex-direction: row;
-    background-color: red;
-    color: white;
+    display: flex;  /* Activa Flexbox en la barra de navegación */
+    justify-content: space-between;  /* Separa los elementos del menú */
+    flex-direction: row; /* Organiza los elementos horizontalmente */
+    background-color: red;  /* Establece el fondo de color rojo */
+    color: white; /* Establece el color del texto en blanco */
 }
 header nav ul li{
-    list-style: none;
+    list-style: none; /* Elimina los puntos de la lista */
 }
 a{
-    text-decoration: none;
-    color: white;
+    text-decoration: none;  /* Elimina el subrayado de los enlaces */
+    color: white;  /* Establece el color de los enlaces en blanco */
 }
 nav ul {
-    display: flex;
-    flex-direction: row;
-    list-style: none;
-    justify-content: space-around;
-    gap: 20px;
+    display: flex; /* Activa Flexbox para organizar los enlaces */
+    flex-direction: row; /* Coloca los enlaces en horizontal */
+    list-style: none; /* Elimina los marcadores de la lista */
+    justify-content: space-around; /* Distribuye el espacio entre los enlaces */
+    gap: 20px; /* Deja 20 píxeles de separación entre los enlaces */
 }
 #enlaces-fotos a{
-    color: black;
+    color: black; /* Establece los enlaces de las fotos en negro */
 }
 #enlaces-fotos{
-    margin: 30px;
-    background-color: rgb(221, 113, 113);
-    border-radius: 15px;
-    padding: 25px;
+    margin: 30px;  /* Añade 30 píxeles de margen exterior */
+    background-color: rgb(221, 113, 113); /* Establece el color de fondo */
+    border-radius: 15px;  /* Redondea las esquinas del contenedor */
+    padding: 25px; /* Añade 25 píxeles de espacio interior */
 }
 #imagen-fullsize img{
-    width: 100%;
-    height: 100%;
+    width: 100%;  /* Hace que la imagen ocupe todo el ancho disponible */
+    height: 100%; /* Hace que la imagen ocupe toda la altura disponible */
 }
 #imagen-fullsize{
-    display: flex;
-    justify-content: center;
+    display: flex; /* Activa Flexbox en el contenedor de la imagen */
+    justify-content: center; /* Centra la imagen horizontalmente */
 }
 .cartucho{
-    position: absolute;
-    right: -25px;
-    bottom: 4px;
-    width: 45px;
-    height: 80px;
-    
+    position: absolute; /* Permite colocar el cartucho sobre otra imagen */
+    right: -25px;  /* Desplaza el cartucho 25 píxeles hacia la derecha */
+    bottom: 4px;/* Sitúa el cartucho a 4 píxeles del borde inferior */
+    width: 45px; /* Establece el ancho del cartucho */
+    height: 80px; /* Establece la altura del cartucho */
+
 }
 .portada-cartucho{
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 2;
+    position: absolute;  /* Permite superponer la portada */
+    top: 0; /* Coloca la imagen en el borde superior */
+    left: 0;  /* Coloca la imagen en el borde izquierdo */
+    width: 100%;  /* Ocupa todo el ancho del contenedor */
+    height: 100%; /* Ocupa toda la altura del contenedor */
+    z-index: 2; /* Coloca la imagen en una capa superior */
 }
 .imagen-de-galeria article{
-    position: relative;
-    width: 100%;
-    height: 100%;
+    position: relative; /* Establece una referencia para posicionar el cartucho */
+    width: 100%; /* Ocupa todo el ancho de la tarjeta */
+    height: 100%; /* Ocupa toda la altura de la tarjeta */
 }
 #info-de-juego{
-    padding: 50px;
-    background-color: red;
-    color: white;
-    margin: 50px;
-    border-radius:15px;
+    padding: 50px; /* Añade 50 píxeles de espacio interior */
+    background-color: red; /* Establece el fondo de color rojo */
+    color: white; /* Establece el texto de color blanco */
+    margin: 50px; /* Añade 50 píxeles de margen exterior */
+    border-radius:15px; /* Redondea las esquinas del contenedor */
     
 }
 h1{
-    border-bottom: 2px white solid;
+    border-bottom: 2px white solid; /* Añade una línea blanca inferior de 2 píxeles */
 }
 h2{
-    border-bottom: 1px white solid;
+    border-bottom: 1px white solid; /* Añade una línea blanca inferior de 1 píxel */
 }
 table{
-    background-color: darkred;
-    border-radius: 20px;
-    padding: 20px;
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    font-size: large;
-    margin-top: 15px;
+    background-color: darkred;  /* Establece el fondo de color rojo oscuro */
+    border-radius: 20px; /* Redondea las esquinas de la tabla */
+    padding: 20px; /* Añade 20 píxeles de espacio interior */
+    display: flex; /* Activa Flexbox en la tabla */
+    justify-content: center; /* Centra el contenido horizontalmente */
+    flex-direction: column; /* Organiza el contenido verticalmente */
+    font-size: large; /* Aumenta el tamaño de la letra */
+    margin-top: 15px;  /* Añade 15 píxeles de margen superior */
 }
 caption{
-    font-size: larger;
-    font-weight: 800;
-    margin-top: 10px;
-    margin-bottom: 10px;
-    border: 1px solid white;
-    padding: 5px;
+    font-size: larger; /* Aumenta el tamaño de la letra */
+    font-weight: 800; /* Establece un grosor de letra muy marcado */
+    margin-top: 10px; /* Añade 10 píxeles de margen superior */
+    margin-bottom: 10px; /* Añade 10 píxeles de margen inferior */
+    border: 1px solid white; /* Añade un borde blanco de 1 píxel */
+    padding: 5px; /* Añade 5 píxeles de espacio interior */
 }
 td{
-    border: 1px solid rgb(51, 0, 0);
-    padding: 5px;   
+    border: 1px solid rgb(51, 0, 0); /* Añade un borde de color rojo muy oscuro */
+    padding: 5px;  /* Añade 5 píxeles de espacio interior */
 }
 th{
-    border: 1px solid rgb(51, 0, 0);
-    padding: 5px;
+    border: 1px solid rgb(51, 0, 0);  /* Añade un borde de color rojo muy oscuro */
+    padding: 5px; /* Añade 5 píxeles de espacio interior */
 }
 .enlaces-fuentes a{
-    color: black;
+    color: black; /* Establece los enlaces de las fuentes en negro */
 }
 .enlaces-fuentes{
-    margin: 15px 30px 30px 30px;
-    background-color: rgb(221, 113, 113);
-    border-radius: 15px;
-    padding: 25px;
+    margin: 15px 30px 30px 30px; /* Establece los márgenes: arriba, derecha, abajo e izquierda */
+    background-color: rgb(221, 113, 113); /* Establece el color de fondo */
+    border-radius: 15px; /* Redondea las esquinas del contenedor */
+    padding: 25px; /* Añade 25 píxeles de espacio interior */
 }
 #como-lo-hice{
-    margin:30px;
-    background-color: rgb(245, 15, 15);
-    border-radius: 15px;
-    padding: 65px;
-    color: white;
+    margin:30px;  /* Añade 30 píxeles de margen exterior */
+    background-color: rgb(245, 15, 15); /* Establece el fondo de color rojo */
+    border-radius: 15px; /* Redondea las esquinas del contenedor */
+    padding: 65px; /* Añade 65 píxeles de espacio interior */
+    color: white; /* Establece el texto de color blanco */
 }

@@ -1,36 +1,50 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>¿CÓMO SE HA HECHO? </title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">PRINCIPAL</a></li>
-                <li><a href="#">¿CÓMO SE HA HECHO?</a></li>
-                <li><a href="referencias.html">REFERENCIAS</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <div id="como-lo-hice">
-            <h1>¿Como se ha hecho el trabajo?</h1>
-            <p>Primero de todo el código, en este trabajo se apñicó el HTML5 para estructura y el contenido de la página, y el CSS3 para la parte gráfica de la pagina, que son colores, posición de texto y objetos (para esto se usó mayoritariamente el justify-content y align items). Como el editor del código he usado Visual Studio Code 2026.</p>
+<!DOCTYPE html> <!-- Indica que el documento utiliza HTML5 -->
+<html lang="es"> <!-- Define el idioma de la página como español -->
+<head><!-- Contiene la configuración de la página -->
+    <meta charset="UTF-8">  <!-- Permite utilizar acentos y caracteres especiales -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- Adapta la página al tamaño del dispositivo -->
+    <title>¿CÓMO SE HA HECHO? </title> <!-- Establece el título de la pestaña -->
+    <link rel="stylesheet" href="styles.css">  <!-- Enlaza el archivo externo de estilos CSS -->
+    <link rel="icon" type="image/png" href="img/thumbnails/icono-pequeño.png"> <!-- Establece el icono que aparece en la pestaña del navegador, indicando que es una imagen PNG y su ubicación -->
+</head> <!-- Cierra la cabecera -->
+<body> <!-- Contiene todo el contenido visible de la página -->
+    <header> <!-- Define la cabecera de la página -->
+        <nav> <!-- Crea la barra de navegación -->
+            <ul><!-- Crea una lista para organizar los enlaces -->
+                <li><a href="index.html">PRINCIPAL</a></li> <!-- Enlace a la página principal -->
+                <li><a href="#">¿CÓMO SE HA HECHO?</a></li> <!-- Enlace a la página actual -->
+                <li><a href="referencias.html">REFERENCIAS</a></li> <!-- Enlace a la página de referencias -->
+            </ul> <!-- Cierra la lista de enlaces -->
+        </nav> <!-- Cierra la barra de navegación -->
+    </header> <!-- Cierra la cabecera -->
+    <main> <!-- Define el contenido principal de la página -->
+        <div id="como-lo-hice"> <!-- Crea el contenedor que agrupa toda la explicación -->
+            <h1>¿Como se ha hecho el trabajo?</h1> <!-- Título principal de la página -->
+            <p>Para realizar este trabajo he utilizado principalmente HTML5 y CSS3. HTML5 se ha empleado para crear la estructura y organizar el contenido de las diferentes páginas, mientras que CSS3 se ha utilizado para desarrollar toda la parte visual de la web, como los colores, los tamaños, las posiciones, los bordes y la distribución de los elementos. Para organizar y alinear los diferentes objetos he utilizado principalmente Flexbox, mediante propiedades como justify-content y align-items, además de diferentes métodos de posicionamiento.</p>  
+            <p>Como editor de código he utilizado Visual Studio Code 2026, desde donde he escrito y organizado los documentos HTML y CSS del proyecto. También he utilizado el navegador para comprobar el resultado visual de los cambios realizados durante el desarrollo.</p>
 
-            <h2>Proceso de trabajo</h2>
-            <p>Era irregular, no iba cada dia con el mismo avance en el trabajo, los 2 primeros dias habia tardado bastante en entender que y cómo exactamente se hace. A partir ya del tercer dia de trabajo y en pequeñas sessiones libres en otras asignaturas he ido avanzado poco a poco, en el puente habia intentado avanzar lo máximo que podia. Y el lunes 14 me puse a intentar a "acabar" el código.</p>
+            <h2>Proceso de trabajo</h2> <!-- Subtítulo del apartado sobre el desarrollo -->
+            <p>El desarrollo del trabajo no ha seguido un ritmo completamente regular, ya que no todos los días he podido avanzar en la misma medida. Durante los dos primeros días tardé bastante en comprender cómo debía organizar el código y qué elementos tenía que utilizar para conseguir el resultado que quería.</p> 
+            <p>Empecé el proyecto creando el archivo index.html. Mi primera intención fue establecer una estructura común para las páginas de la web, empezando por las etiquetas principales: head, body, header, main y footer. Una vez preparada esta estructura, añadí el menú de navegación, que permite desplazarse entre la página principal, el apartado de cómo se ha hecho y las referencias.</p>
+            <p>Después comencé a desarrollar la galería de videojuegos. Desde el principio tenía clara la temática que quería utilizar, por lo que primero seleccioné las portadas de los doce juegos y las organicé en el orden que había decidido. Una vez colocadas todas las imágenes principales, añadí los elementos figure correspondientes a los  cartuchos de Nintendo Switch. Para conseguir que cada cartucho mostrase su propia portada, tuve que trabajar con el posicionamiento de las imágenes y utilizar diferentes capas mediante z-index.</p>
+            <p>Cuando terminé la estructura principal del index.html, empecé a crear las páginas individuales de cada videojuego. En cada una añadí una imagen de mayor tamaño, el título, una descripción y tablas con información sobre sus características, como el desarrollador, el género, la fecha de lanzamiento, las plataformas, los idiomas y el número de jugadores. También busqué información sobre el tiempo aproximado necesario para completar cada juego.</p>
+            <p>Durante el desarrollo fui aplicando los estilos CSS para conseguir que todas las páginas mantuvieran una apariencia similar. Después añadí la página de referencias, donde reuní los enlaces de las imágenes y las fuentes de información utilizadas.</p>
+            <p>Los dos primeros días fueron los más complicados, pero a partir del tercer día conseguí avanzar con mayor facilidad. También aproveché pequeñas sesiones libres durante otras asignaturas para continuar el proyecto y, durante el puente, intenté avanzar todo lo que pude. Finalmente, el lunes 14 me centré en terminar los últimos detalles, entre ellos añadir el favicon de la página, crear este apartado explicativo y comentar buena parte del código.</p>
+            <h2>Desiciones del diseño</h2>  <!-- Subtítulo del apartado sobre las decisiones visuales -->
+            <p>Para elegir la temática del proyecto decidí utilizar videojuegos de Nintendo, ya que me parecía una buena opción para crear una galería visual con diferentes portadas. Seleccioné doce juegos de distintos géneros para que la colección tuviera variedad.</p>
+            <p> En cuanto a los colores, tomé como referencia la identidad visual de Nintendo, especialmente su página oficial y el diseño de la consola Nintendo Switch. Por este motivo elegí principalmente el rojo y el blanco, que son colores muy representativos de la marca. También utilicé el negro y diferentes tonos de rojo para los bordes, fondos y tablas informativas.</p>
+            <p>La página principal se diseñó como una galería de imágenes, donde las portadas de los videojuegos tienen el protagonismo. Además, decidí añadir pequeñas imágenes de los cartuchos para dar más personalidad a las tarjetas y hacer que la presentación fuera más parecida a una colección de videojuegos físicos.</p>
+            <p>Para las páginas individuales mantuve una estructura común, colocando una imagen grande del videojuego en la parte superior y la información debajo. De esta manera, todas las fichas siguen el mismo estilo y resulta más fácil localizar los datos de cada título.</p>
 
-            <h2>Desiciones del diseño</h2>
-            <p>He elegido juegos de compania Nintendo como base para la galeria de imagenes,y como referencia, habia cogigo la pagina oficial donde mayoritariamene se usa el rojo y el blanco (igual que el logo de la nintendo switch).</p>
-        </div>
+            <h2>Organización y comentarios del código</h2>
+            <p>He separado la estructura HTML de los estilos CSS mediante un archivo externo llamado styles.css, que utilizan las diferentes páginas del proyecto. Así puedo mantener unos estilos comunes y modificar el diseño general sin tener que repetir todas las propiedades en cada documento.</p>
+            <p>También he añadido comentarios en gran parte del código para explicar la función de las etiquetas HTML y las propiedades CSS utilizadas. En algunos fragmentos que se repiten en diferentes partes de la página no he escrito todos los comentarios de nuevo, ya que su funcionamiento es el mismo.</p>
+            <p>En general, el trabajo ha sido un proceso de aprendizaje en el que he tenido que probar diferentes propiedades, corregir errores de posicionamiento y ajustar los tamaños de las imágenes hasta conseguir el resultado visual que buscaba.</p>
+        </div> <!-- Cierra el contenedor de la explicación -->
         
-    </main>
-    <footer>
+    </main> <!-- Cierra el contenido principal -->
+    <footer> <!-- Define el pie de página -->
 
-    </footer>
-</body>
-</html>
+    </footer> <!-- Cierra el pie de página -->
+</body> <!-- Cierra el cuerpo del documento -->
+</html> <!-- Cierra el documento HTML -->
